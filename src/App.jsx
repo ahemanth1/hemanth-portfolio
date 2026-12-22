@@ -227,7 +227,7 @@ useEffect(() => {
         marginInline: 'auto',
         lineHeight: '1.6'
       }}>
-        Computer Science and Engineering student at Seshadri Rao Gudlavalleru Engineering College.<br />
+        B.Tech graduate in Computer Science and Engineering from Seshadri Rao Gudlavalleru Engineering College.<br/>
       </p>
 
       <div className="row" style={{
