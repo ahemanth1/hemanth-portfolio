@@ -261,7 +261,11 @@ useEffect(() => {
         <div className="wrap">
           <h2 className="section-title">About</h2>
           <p className="subtitle" style={{ marginTop: 12, maxWidth: 780 }}>
-            I am a dedicated B.Tech student specializing in Computer Science and Engineering. With a solid academic background and a strong passion for technology, I aim to leverage my programming skills and problem-solving abilities to develop innovative solutions. My internships have honed my practical experience, and I thrive in collaborative settings. I am eager to contribute my skills and continue learning.
+            I am a Computer Science and Engineering graduate with a strong interest in software development and emerging technologies. I have a foundation in Python, Java, JavaScript, and web development, along with experience working with databases such as MySQL and MongoDB.
+
+            I have developed projects involving web applications, database management, and full-stack development, which have helped me strengthen my problem-solving and programming skills. I am also familiar with Python libraries such as NumPy and Pandas for data manipulation and analysis.
+
+            I am a quick learner, adaptable, and passionate about building practical solutions. I am currently looking for an opportunity to begin my professional career, contribute to real-world projects, and continuously grow as a software developer.
           </p>
         </div>
       </section>
