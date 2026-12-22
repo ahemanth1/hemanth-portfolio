@@ -58,8 +58,8 @@ const skillCategories = [
   {
     title: "Database",
     items: [
-      { name: "MySQL", level: 3, icon: "fa-solid fa-database" },
-      { name: "MongoDB", level: 3, icon: "fa-solid fa-leaf" },
+      { name: "MySQL", level: 4, icon: "fa-solid fa-database" },
+      { name: "MongoDB", level: 4, icon: "fa-solid fa-leaf" },
     ],
   },
   {
@@ -75,7 +75,7 @@ const skillCategories = [
       { name: "GitHub", level: 3, icon: "fa-brands fa-github" },
       { name: "VS Code", level: 4, icon: "fa-solid fa-code" },
       { name: "PyCharm", level: 4, icon: "fa-solid fa-laptop-code" },
-      { name: "Jupyter Notebook", level: 3, icon: "fa-solid fa-book-open" },
+      { name: "Jupyter Notebook", level: 4, icon: "fa-solid fa-book-open" },
       { name: "Orange", level: 3, icon: "fa-solid fa-chart-simple" },
     ],
   },
