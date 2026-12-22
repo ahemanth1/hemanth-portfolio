@@ -208,7 +208,7 @@ useEffect(() => {
         gap: '16px'
       }}>
         <a href="#contact" className="btn">Contact Me</a>
-        <a href="/resume.pdf" className="btn">Download Resume</a>
+        <a href="/Hemanth_Resume.pdf" className="btn">Download Resume</a>
       </div>
 
       <p className="subtitle" style={{
