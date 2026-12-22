@@ -1,32 +1,49 @@
 import { useEffect, useState } from "react";
 export default function Portfolio() {
   // --- DATA ---
-  const projects = [
-    {
-      title: "Online Train Reservation System",
-      description:
+  
+const projects = [
+  {
+    title: "Online Train Reservation System",
+    description:
       "Dynamic web-based ticket booking with auth, schedules, and secure bookings.",
-      tech: ["HTML", "CSS", "PHP", "MySQL"],
-      links: {code:"https://github.com/ahemanth1/Online-Train-Reservation-System" },
-      image: "/train-project.jpg",
+    tech: ["HTML", "CSS", "PHP", "MySQL"],
+    links: {
+      code: "https://github.com/ahemanth1/Online-Train-Reservation-System"
     },
-    {
-      title: "Flip Cards Web Component",
-      description:
-        "Interactive flip-card UI with smooth 3D transitions and DOM manipulation.",
-      tech: ["HTML", "CSS", "JavaScript"],
-      links: {code: "https://github.com/ahemanth1/FlipCards" },
-      image: "/flipcard.jpg",
+    image: "/train-project.jpg",
+  },
+  {
+    title: "Flip Cards Web Component",
+    description:
+      "Interactive flip-card UI with smooth 3D transitions and DOM manipulation.",
+    tech: ["HTML", "CSS", "JavaScript"],
+    links: {
+      code: "https://github.com/ahemanth1/FlipCards"
     },
-  ];
+    image: "/flipcard.jpg",
+  },
+  {
+    title: "Book-A-Doctor (DocSpot)",
+    description:
+      "Full-stack doctor appointment booking platform with Patient, Doctor, and Admin roles, doctor approval, and appointment management.",
+    tech: ["React.js", "Node.js", "Express.js", "MongoDB", "Mongoose", "JWT"],
+    links: {
+      code: "https://github.com/ahemanth1/doctor-appointment-system"
+    },
+    image: "/doctor-project.jpg",
+  },
+];
 
-  const skillCategories = [
+
+
+const skillCategories = [
   {
     title: "Programming",
     items: [
       { name: "Python", level: 4, icon: "fa-brands fa-python" },
-      { name: "C", level: 3, icon: "fa-sollid fa-c" },
-      { name: "Java", level:3, icon: "fa-brands fa-java"},
+      { name: "C", level: 3, icon: "fa-solid fa-c" },
+      { name: "Java", level: 3, icon: "fa-brands fa-java" },
     ],
   },
   {
@@ -42,6 +59,14 @@ export default function Portfolio() {
     title: "Database",
     items: [
       { name: "MySQL", level: 3, icon: "fa-solid fa-database" },
+      { name: "MongoDB", level: 3, icon: "fa-solid fa-leaf" },
+    ],
+  },
+  {
+    title: "Libraries",
+    items: [
+      { name: "NumPy", level: 3, icon: "fa-solid fa-calculator" },
+      { name: "Pandas", level: 3, icon: "fa-solid fa-table" },
     ],
   },
   {
@@ -49,10 +74,13 @@ export default function Portfolio() {
     items: [
       { name: "GitHub", level: 3, icon: "fa-brands fa-github" },
       { name: "VS Code", level: 4, icon: "fa-solid fa-code" },
+      { name: "PyCharm", level: 4, icon: "fa-solid fa-laptop-code" },
+      { name: "Jupyter Notebook", level: 3, icon: "fa-solid fa-book-open" },
       { name: "Orange", level: 3, icon: "fa-solid fa-chart-simple" },
     ],
   },
 ];
+
 // Theme state
   const [theme, setTheme] = useState(() => {
   const saved = localStorage.getItem("theme");
